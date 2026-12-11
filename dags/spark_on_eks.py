@@ -24,3 +24,5 @@ with DAG(
         get_logs=True,
         delete_on_termination=True,
     )
+
+    start >> run_spark
